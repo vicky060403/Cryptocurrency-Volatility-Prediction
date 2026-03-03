@@ -1,0 +1,21 @@
+# Virtual Environment
+crypto_project/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files
+models/
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
