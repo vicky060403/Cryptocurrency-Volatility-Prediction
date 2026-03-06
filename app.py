@@ -6,7 +6,7 @@ import os
 
 # Set page layout
 st.set_page_config(page_title="Crypto Volatility Predictor", layout="wide")
-st.title("📊 Cryptocurrency Volatility Prediction Dashboard")
+st.title("Cryptocurrency Volatility Prediction Dashboard")
 
 # Load Model, Scaler, and Data
 @st.cache_resource
