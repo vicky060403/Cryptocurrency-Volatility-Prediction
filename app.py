@@ -107,4 +107,4 @@ if st.button("Generate Forecast"):
             st.success("🟢 LOW VOLATILITY")
 
 st.sidebar.markdown("---")
-st.sidebar.write("Developed for Crypto Volatility Prediction Project")
+st.sidebar.write("Developed for Crypto Volatility Prediction")
