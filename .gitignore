@@ -7,8 +7,8 @@ __pycache__/
 *.pyc
 
 # Model files
-models/
-*.pkl
+# models/git
+# *.pkl
 
 # Jupyter
 .ipynb_checkpoints
